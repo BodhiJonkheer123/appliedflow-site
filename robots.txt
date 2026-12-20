@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://appliedflow.nl/sitemap.xml

@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 260">
+<defs><path id="B" d="M0 0H41C62 0 74 9.5 74 26c0 11.4-6.1 18.9-15.5 22.2C71.8 51 79 59.4 79 72c0 18.2-13.2 28-35 28H0ZM16 13.5v29.2h23.4C51.3 42.7 58 37.6 58 28c0-9.6-6.5-14.5-18.7-14.5ZM16 55.8v30.7h26.3c13.2 0 20.2-5.3 20.2-15.3 0-10-7.3-15.4-20.2-15.4Z"/><path id="v" d="M0 27.3h16.5l19.1 56.9 19-56.9h16L44.3 100H26.1Z"/><path id="S" d="M15.9 68.2C17.3 81 26 88.6 41.3 88.6c13.6 0 21.8-5.9 21.8-15.5 0-8.7-5.8-12.7-21.1-16L31 54.7C11.3 50.5 2.8 41.7 2.8 26.9 2.8 9.7 17.4-1.8 39.6-1.8c22 0 36.3 11.2 37.5 30.5H61.2C59.8 17.8 52.3 11.4 39 11.4c-12.2 0-20.1 5.4-20.1 14.1 0 8.1 5 12.1 20.4 15.4l11.5 2.5c19.9 4.2 28.6 12.9 28.6 28.1 0 18.5-14.8 30.3-38.4 30.3C15.9 101.8 1.4 89.4 0 68.2Z"/>
+<g id="letters" transform="translate(57 63) skewX(-10)" fill-rule="evenodd">
+  <use href="#B"/><use href="#v" x="83"/><use href="#S" x="156"/>
+</g></defs>
+<path fill="#173ef1" d="M0 0h360v260H0z"/>
+<g stroke="#f9f9f5" stroke-width=".58" fill="#173ef1"><use href="#letters" transform="translate(28.88 36.48)"/>
+<use href="#letters" transform="translate(28.12 35.52)"/>
+<use href="#letters" transform="translate(27.36 34.56)"/>
+<use href="#letters" transform="translate(26.6 33.6)"/>
+<use href="#letters" transform="translate(25.84 32.64)"/>
+<use href="#letters" transform="translate(25.08 31.68)"/>
+<use href="#letters" transform="translate(24.32 30.72)"/>
+<use href="#letters" transform="translate(23.56 29.76)"/>
+<use href="#letters" transform="translate(22.8 28.8)"/>
+<use href="#letters" transform="translate(22.04 27.84)"/>
+<use href="#letters" transform="translate(21.28 26.88)"/>
+<use href="#letters" transform="translate(20.52 25.92)"/>
+<use href="#letters" transform="translate(19.76 24.96)"/>
+<use href="#letters" transform="translate(19 24)"/>
+<use href="#letters" transform="translate(18.24 23.04)"/>
+<use href="#letters" transform="translate(17.48 22.08)"/>
+<use href="#letters" transform="translate(16.72 21.12)"/>
+<use href="#letters" transform="translate(15.96 20.16)"/>
+<use href="#letters" transform="translate(15.2 19.2)"/>
+<use href="#letters" transform="translate(14.44 18.24)"/>
+<use href="#letters" transform="translate(13.68 17.28)"/>
+<use href="#letters" transform="translate(12.92 16.32)"/>
+<use href="#letters" transform="translate(12.16 15.36)"/>
+<use href="#letters" transform="translate(11.4 14.4)"/>
+<use href="#letters" transform="translate(10.64 13.44)"/>
+<use href="#letters" transform="translate(9.88 12.48)"/>
+<use href="#letters" transform="translate(9.12 11.52)"/>
+<use href="#letters" transform="translate(8.36 10.56)"/>
+<use href="#letters" transform="translate(7.6 9.6)"/>
+<use href="#letters" transform="translate(6.84 8.64)"/>
+<use href="#letters" transform="translate(6.08 7.68)"/>
+<use href="#letters" transform="translate(5.32 6.72)"/>
+<use href="#letters" transform="translate(4.56 5.76)"/>
+<use href="#letters" transform="translate(3.8 4.8)"/>
+<use href="#letters" transform="translate(3.04 3.84)"/>
+<use href="#letters" transform="translate(2.28 2.88)"/>
+<use href="#letters" transform="translate(1.52 1.92)"/>
+<use href="#letters" transform="translate(0.76 0.96)"/></g>
+<use href="#letters" stroke="#f9f9f5" stroke-width="2.4" fill="#f9f9f5"/>
+</svg>

@@ -1,0 +1,157 @@
+/* A short product introduction and an example the visitor can change. */
+.service-bar,.further,.all-back,.next-service,.service-bar a{display:flex;align-items:center}
+.service-bar,.further{justify-content:space-between;gap:.8rem;flex-wrap:wrap}
+.service-bar{border-block:1px solid var(--line);padding-block:.6rem}
+.service-bar a,.all-back,.next-service{font-weight:500;letter-spacing:-.02em;gap:.45em;min-height:44px}
+.service-bar a:first-child svg,.all-back svg{transform:rotate(180deg)}
+.service-bar .cta{font-size:clamp(.94rem,1.1vw,1.18rem);margin:0;padding:.65em 1.24em;background:var(--blue);color:#fff}
+.service-bar .cta:hover{background:var(--ink);color:#fff}
+.service-intro,.index-intro{text-align:center;padding-block:clamp(3rem,5vw,6rem) clamp(2.5rem,4vw,5rem)}
+.service-intro>div{color:var(--blue);font-size:clamp(1.13rem,1.55vw,1.68rem);font-weight:500;letter-spacing:-.03em;margin-bottom:.75em}
+.service-intro h1,.index-intro h1{font-size:clamp(2.78rem,5.45vw,6rem);max-width:22em;text-wrap:balance;line-height:1.04;letter-spacing:-.057em;margin:auto}
+.service-intro p,.index-intro p{font-size:clamp(1.16rem,1.62vw,1.85rem);line-height:1.36;letter-spacing:-.028em;max-width:34em;margin:1.1em auto 0;text-wrap:balance;hyphens:none}
+.index-intro{padding-bottom:var(--section)}
+.service-list{margin-bottom:var(--section)}
+.service-row{display:grid;align-items:center;gap:1.4rem;grid-template-columns:2.4em 1.3fr 1fr 1.6em;padding:clamp(1.75rem,2.4vw,3rem) 1rem;border-block-start:1px solid var(--line);color:var(--ink);font-size:clamp(1rem,1.42vw,1.48rem)}
+.service-row:last-child{border-bottom:1px solid var(--line)}
+.service-row h2{font-size:clamp(1.45rem,2.55vw,2.9rem);letter-spacing:-.044em}
+.service-row span{letter-spacing:-.02em;color:var(--dim);line-height:1.32}
+.service-row svg{width:1.52em;stroke-width:1.45;color:var(--blue)}
+.service-row svg:last-child{color:inherit;transition:transform .28s var(--ease)}
+.service-row:is(:hover,:focus-visible) svg:last-child{transform:translateX(.32rem)}
+.service-row:focus-visible{outline-offset:0}
+
+/* Examples use native choices. Each page exposes its own customer decision. */
+.experience{
+  --tint:#eceef1;--copy:#151614;--sub:#505157;--accent:var(--blue);--step:#dadddf;--choice:#fff;
+  background:var(--tint);color:var(--copy);border-radius:clamp(1.5rem,2.6vw,2.8rem);
+  margin-bottom:var(--section);padding:clamp(2.1rem,3.8vw,4.7rem) clamp(1.45rem,5.6vw,6.3rem) clamp(2.5rem,5.2vw,6.25rem);
+  display:grid;grid-template-columns:minmax(0,1fr) auto;align-items:center;gap:clamp(1.9rem,3.3vw,4rem) 2rem;
+  font-size:clamp(1.02rem,1.3vw,1.4rem);letter-spacing:-.02em
+}
+.scene-telefoon,.scene-afspraken,.scene-zichtbaarheid{
+  --tint:#090a0d;--copy:#fff;--sub:#c0c1c6;--accent:#99b5ff;--step:#28292f;--choice:#fff
+}
+.question>span,.transcript span,.invite>span,.letter p span,.request>span,.journey span{
+  display:block;color:var(--accent);font-weight:500;font-size:clamp(.94rem,1.12vw,1.27rem);letter-spacing:-.01em;line-height:1.35;margin-bottom:.4em
+}
+.question h2{font-size:clamp(1.65rem,2.56vw,3rem);letter-spacing:-.04em;text-wrap:balance;line-height:1.1}
+.choices{display:flex;align-items:stretch;border-radius:4rem;padding:4px;background:var(--step);gap:3px}
+.choices label{cursor:pointer;position:relative;display:grid;flex:1 0 auto;min-width:0}
+.choices label span{
+  display:flex;align-items:center;justify-content:center;text-align:center;padding:.68em 1.2em;line-height:1.16;
+  border-radius:4rem;color:var(--copy);min-height:44px;font-size:clamp(.96875rem,1.15vw,1.3rem);font-weight:500;
+  transition:background .22s,color .22s
+}
+.choices input{position:absolute;width:100%;height:100%;inset:0;margin:0;cursor:pointer;appearance:none;background:transparent;border:none;border-radius:4rem}
+.choices input:checked+span{background:var(--choice);color:#111218;box-shadow:0 2px 6px #10121a16}
+.choices input:focus-visible{outline:3px solid var(--accent);outline-offset:4px}
+.choices input:hover:not(:checked)+span{text-decoration:underline;text-underline-offset:.2em}
+.results{grid-column:1/-1}
+.variant{display:none;align-items:center;grid-template-columns:1.15fr 1fr;gap:clamp(2.2rem,7.3vw,8rem)}
+.experience:has(input[value="0"]:checked) .v0,.experience:has(input[value="1"]:checked) .v1,.experience:has(input[value="2"]:checked) .v2{display:grid}
+@supports not selector(:has(input:checked)){
+  .choices{display:none}
+  .variant{display:grid;margin-top:1.5rem}
+}
+.variant>*{min-width:0}
+.variant p,.journey li{font-size:inherit;color:inherit;line-height:1.43;letter-spacing:-.016em;hyphens:none}
+.outcome h3{font-size:clamp(2.1rem,3.32vw,3.9rem);text-wrap:balance;letter-spacing:-.044em;line-height:1.07}
+.outcome p{color:var(--sub);margin-top:1em;font-size:1.09em;max-width:32em}
+@media(prefers-reduced-motion:no-preference){
+ .variant{animation:clarify .38s var(--ease)}
+ @keyframes clarify{from{transform:translateY(.32em);opacity:.72}to{transform:none;opacity:1}}
+}
+/* A spoken exchange with the handoff on the opposite page of the spread. */
+.scene-telefoon .outcome:before{content:"";display:block;width:100%;height:clamp(5rem,7.5vw,9rem);background:url(voice.svg) no-repeat center/100% 100%;margin-bottom:1.5em}
+.transcript p{color:#f4f4f7}
+.transcript p:nth-child(2) span{color:#c1c3ca}
+.transcript p+p{border-top:1px solid #34353c;margin:1.1em 0 0;padding-top:1em}
+.transcript span,.letter p span,.invite>span{margin-bottom:.22em}
+/* Inbox, quote timeline and calendar. */
+.letter,.request,.sample-post,.bill{background:#fff;color:var(--ink);padding:clamp(1.4rem,2.6vw,3rem);border-radius:1.15rem;box-shadow:0 1.25rem 2.8rem -.9rem #0407181c}
+.letter-top{display:flex;align-items:center;gap:.65em;border-bottom:1px solid #dcdce1;padding-bottom:1em;margin-bottom:1.4em;font-size:1.18em;font-weight:500}
+.letter-top svg{color:var(--blue)}
+.journey{list-style:none;padding:0;position:relative}
+.journey li{position:relative;padding-left:1.9em}
+.journey li:not(:last-child){padding-bottom:1.25em}
+.journey li:not(:last-child)::before{content:"";position:absolute;left:.37em;top:.62em;bottom:-.62em;width:2px;background:#a7b6ff}
+.journey li::after{content:"";position:absolute;left:.03em;top:.25em;width:.8em;height:.8em;border-radius:50%;background:var(--blue)}
+.journey span{margin-bottom:.18em}
+.scene-afspraken .results{border-top:1px solid #34353c;padding-top:clamp(2rem,4vw,5rem)}
+.booking{display:grid;justify-items:start;gap:.48em}
+.booking>span{color:var(--accent);font-size:1.28em;letter-spacing:-.025em}
+.booking strong{font-size:clamp(4.5rem,8.8vw,9rem);font-variant-numeric:tabular-nums;letter-spacing:-.07em;font-weight:500;line-height:1;margin-left:-.045em}
+.booking div{display:flex;gap:.55em;align-items:center;margin-top:.85em}
+.booking svg{color:var(--accent)}
+/* Invoice proof, review request, maintenance invitation and social artwork. */
+.bill{border-radius:0;padding-bottom:2.65em;position:relative}
+.bill:after{content:"";position:absolute;inset:auto 0 -1px;height:12px;background:linear-gradient(45deg,var(--tint) 7px,transparent 7.5px),linear-gradient(-45deg,var(--tint) 7px,transparent 7.5px);background-size:20px 20px}
+.bill strong{display:block;color:var(--blue);margin:.42em 0 1em;font-size:1.7em;font-weight:500;letter-spacing:-.045em;line-height:1.08}
+.bill div{display:flex;justify-content:space-between;flex-wrap:wrap;gap:.5em;border-top:1px dashed #bfc0c6;padding-top:.84em;margin-top:.8em}
+.bill div span{color:#545556}
+.request{display:grid;justify-items:center;text-align:center;gap:1.1em}
+.request>svg{width:3.4em;color:var(--blue);stroke-width:1}
+.request>span{margin:0}
+.request strong{font-weight:500;font-size:.95em;border-top:1px solid #dcdce1;width:100%;padding-top:1.4em}
+.scene-klanten{--tint:#1239da;--copy:#fff;--sub:#f2f4ff;--accent:#e0e7ff;--step:#0c299f}
+.invite p:nth-of-type(2){font-size:1.37em;letter-spacing:-.03em;line-height:1.27}
+.invite>span:nth-of-type(2){margin-top:1.8em;padding-top:1.45em;border-top:1px solid #849bff}
+.sample-post{padding:0;overflow:hidden}
+.sample-post svg{display:block;width:100%;background:#173ef1;color:white;stroke-width:1.8}
+.sample-post p{padding:1.2em 1.35em 1.5em;color:var(--ink)}
+.workings>div,.workings ol{min-width:0}
+.workings .study-art{width:80%;margin:1rem 0 0 -3%}
+.workings ol{list-style:none;counter-reset:stage;padding:0}
+.workings li{counter-increment:stage;position:relative;padding-left:2.15em}
+.workings li:before{content:counter(stage,decimal-leading-zero);position:absolute;top:.08em;left:0;color:var(--blue);font-variant-numeric:tabular-nums;font-weight:500}
+.workings li+li{margin-top:2em}
+.workings h3{color:var(--ink);text-wrap:balance}
+.further{border-top:1px solid var(--line);padding-block:clamp(1.8rem,3.7vw,4.5rem);font-size:clamp(1.09rem,1.56vw,1.7rem);letter-spacing:-.036em}
+.next-service{color:var(--blue)}
+.all-back{flex-direction:row-reverse}
+@media(max-width:62rem){
+  .experience{grid-template-columns:100%;gap:1.5rem}
+  .variant{gap:2.5rem}
+  .choices{justify-self:start}
+}
+@media(max-width:47rem){
+  .service p,.service-index p,body:has(.service) footer p{hyphens:none}
+  .service-intro,.index-intro{padding-block:2.7rem 2.25rem}
+  .service-intro h1,.index-intro h1{font-size:clamp(2.17rem,9.25vw,3.65rem);letter-spacing:-.05em;line-height:1.07}
+  .service-intro p,.index-intro p{font-size:clamp(1.07rem,4.45vw,1.25rem);max-width:34em}
+  .service-intro>div{font-size:1.03rem}
+  .service-row{grid-template-columns:1.5rem 1fr 1.25rem;padding:1.5rem .1rem;gap:.38rem .95rem}
+  .service-row h2{font-size:clamp(1.35rem,5.6vw,1.75rem)}
+  .service-row svg{align-self:start;width:1.4rem}
+  .service-row svg:last-child{grid-row:1;grid-column:3;width:1.15rem;align-self:center}
+  .service-row span{grid-row:2;grid-column:2/-1}
+  .service-bar{gap:.65rem}
+  .service-bar a{font-size:.94rem;gap:.3em}
+  .service-bar .cta{padding:.68em 1.04em}
+  .experience{width:calc(100% - var(--side)*1.33);padding:1.85rem clamp(1.25rem,5.4vw,2.25rem) 2.1rem;gap:1.36rem}
+  .question h2{font-size:clamp(1.55rem,6.25vw,2rem)}
+  .choices{justify-self:stretch;border-radius:1.8rem;flex-wrap:wrap}
+  .choices label{flex:1 1 4em}
+  .choices label span{font-size:.94rem;padding:.7em .44em;overflow-wrap:anywhere}
+  .variant{grid-template-columns:minmax(0,1fr);gap:1.6rem}
+  .outcome h3{font-size:clamp(1.55rem,6.3vw,2.1rem);letter-spacing:-.035em}
+  .outcome p{font-size:1em;margin-top:.63em}
+  .scene-telefoon .outcome:before{height:3.6em;margin-bottom:1em}
+  .letter,.request,.bill{padding-inline:1.22em}
+  .letter p,.sample-post p,.bill div{font-size:.98em}
+  .booking strong{font-size:clamp(4.5rem,18vw,7.5rem)}
+  .workings .study-art{display:none}
+  .further{gap:1rem;font-size:1rem}
+}
+@media(max-width:380px){
+  .service-bar .cta svg{display:none}
+  .service-bar .cta{font-size:.875rem;padding-inline:.83em}
+  .service-bar a:first-child{font-size:.875rem}
+  .choices label span{font-size:.9rem}
+  .experience{padding-inline:1.08rem}
+}
+@media(forced-colors:active){
+  .choices input:checked+span{outline:2px solid Highlight;outline-offset:-3px}
+  .choices input:focus-visible{outline:3px dashed Highlight;outline-offset:3px}
+}
